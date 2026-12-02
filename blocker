@@ -1,5 +1,0 @@
-#!/bin/sh
-# Starts Blocker for Chrome using the JavaScript for Automation engine built into macOS.
-HERE="$(cd "$(dirname "$0")" && pwd)"
-export BLOCKER_RESOURCES="$HERE/../Resources"
-exec /usr/bin/osascript -l JavaScript "$BLOCKER_RESOURCES/blocker.js" "$@"
